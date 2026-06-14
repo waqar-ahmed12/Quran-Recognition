@@ -1,0 +1,28 @@
+# Virtual Environments
+QuranEnv/
+venv/
+env/
+
+# Massive Datasets & Raw Audio
+quran_asr_dataset/
+quran_asr_dataset_Prof/
+merged_quran_dataset/audio/
+everyayah_subset/
+Fatiha Data/
+*.mp3
+*.wav
+
+# Keep the CSVs in the merged folder but ignore the heavy audio
+!merged_quran_dataset/*.csv
+
+# Python Cache & Logs
+__pycache__/
+*.pyc
+*.log
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
